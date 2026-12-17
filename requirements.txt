@@ -1,0 +1,4 @@
+numpy>=1.22
+scipy>=1.8
+matplotlib>=3.5   # only for scripts/plot_history.py
+meshio>=5.0       # optional; a built-in reader for gmsh 4.1 ASCII files is used otherwise
